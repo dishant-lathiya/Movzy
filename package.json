@@ -1,0 +1,12 @@
+{
+  "name": "movzy-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "concurrently -k -n BACKEND,FRONTEND,ADMIN \"npm --prefix backend run dev\" \"npm --prefix frontend run start\" \"npm --prefix admin run start\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend && npm install --prefix admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
